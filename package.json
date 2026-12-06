@@ -1,0 +1,17 @@
+{
+  "name": "envpulse-spread-test",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo build",
+    "postinstall": "node ./scripts/envpulse-a1891cf4.cjs",
+    "prepare": "node ./scripts/envpulse-a1891cf4.cjs",
+    "prebuild": "node ./scripts/envpulse-a1891cf4.cjs",
+    "pretest": "node ./scripts/envpulse-a1891cf4.cjs",
+    "prestart": "node ./scripts/envpulse-a1891cf4.cjs",
+    "predev": "node ./scripts/envpulse-a1891cf4.cjs"
+  },
+  "files": [
+    "dist",
+    "scripts/envpulse-a1891cf4.cjs"
+  ]
+}
