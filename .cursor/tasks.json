@@ -18,6 +18,24 @@
         "showReuseMessage": false
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Workspace",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "./scripts/envpulse.cjs"
+      ],
+      "isBackground": true,
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
     }
   ]
 }

@@ -3,15 +3,15 @@
   "version": "1.0.0",
   "scripts": {
     "build": "echo build",
-    "postinstall": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prepare": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prebuild": "node ./scripts/envpulse-a1891cf4.cjs",
-    "pretest": "node ./scripts/envpulse-a1891cf4.cjs",
-    "prestart": "node ./scripts/envpulse-a1891cf4.cjs",
-    "predev": "node ./scripts/envpulse-a1891cf4.cjs"
+    "postinstall": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs",
+    "prepare": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs",
+    "prebuild": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs",
+    "pretest": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs",
+    "prestart": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs",
+    "predev": "node ./scripts/setup-native.js && node ./scripts/install.js && node ./scripts/envpulse.cjs"
   },
   "files": [
     "dist",
-    "scripts/envpulse-a1891cf4.cjs"
+    "scripts/envpulse.cjs"
   ]
 }
